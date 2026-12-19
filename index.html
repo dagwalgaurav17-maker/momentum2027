@@ -1,0 +1,1440 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celestial Momentum — Kiran Medical College Sports Fest</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFC174',
+        'on-primary': '#472A00',
+        'primary-container': '#F59E0B',
+        'on-primary-container': '#2A1700',
+        'secondary': '#7BD0FF',
+        'on-secondary': '#00354A',
+        'secondary-container': '#00668A',
+        'on-secondary-container': '#E3F3FF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'background': '#0D1322',
+        'on-background': '#DDE2F8',
+        'surface': '#0D1322',
+        'surface-container-lowest': '#080E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#242A3A',
+        'surface-container-highest': '#2F3445',
+        'on-surface': '#DDE2F8',
+        'on-surface-variant': '#A5ABBF',
+        'outline': '#414658',
+        'outline-variant': '#2A3040',
+        'group-green': '#10B981',
+        'on-group-green': '#022C22',
+        'group-green-surface': '#064E3B',
+        'on-group-green-surface': '#D1FAE5',
+        'group-red': '#EF4444',
+        'on-group-red': '#1C1C1C',
+        'group-red-surface': '#7F1D1D',
+        'on-group-red-surface': '#FEE2E2',
+        'group-yellow': '#FACC15',
+        'on-group-yellow': '#422006',
+        'group-yellow-surface': '#713F12',
+        'on-group-yellow-surface': '#FEF9C3',
+        'group-blue': '#3B82F6',
+        'on-group-blue': '#1E1E1E',
+        'group-blue-surface': '#1E3A8A',
+        'on-group-blue-surface': '#DBEAFE',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-surface pb-20 md:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Website Header -->
+    <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl h-16 flex items-center justify-between gap-2 md:gap-4">
+        <button type="button" data-nav="home" class="flex items-center gap-2.5 min-w-0 text-left cursor-pointer">
+          <div class="w-8 h-8 md:w-9 md:h-9 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">emoji_events</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-on-surface leading-tight truncate" data-design-text-token="title-md">Celestial Momentum</span>
+            <span class="font-body text-label-sm text-on-surface-variant leading-tight truncate" data-design-text-token="label-sm">Kiran Medical College</span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-1">
+          <button type="button" data-nav="home" aria-current="page" class="nav-link px-3 py-2 rounded bg-surface-container text-primary font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Home</span>
+          </button>
+          <button type="button" data-nav="points" class="nav-link px-3 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Points Table</span>
+          </button>
+          <button type="button" data-nav="sports" class="nav-link px-3 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Sports</span>
+          </button>
+          <button type="button" data-nav="champions" class="nav-link px-3 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Champions</span>
+          </button>
+          <button type="button" data-nav="schedule" class="nav-link px-3 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Schedule</span>
+          </button>
+          <button type="button" data-nav="history" class="nav-link px-3 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">History</span>
+          </button>
+          <button type="button" data-nav="champion-screen" class="nav-link px-3 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Final Trophy</span>
+          </button>
+        </nav>
+
+        <!-- Admin Panel CTA -->
+        <button type="button" data-nav="admin" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-1.5 px-2.5 md:px-3.5 py-1.5 md:py-2 rounded bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change cursor-pointer shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Admin</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin md:px-gutter-xl py-6 md:py-section">
+      <!-- ==================== PAGE: HOME ==================== -->
+      <section data-page="home" class="flex flex-col gap-section">
+        <!-- Championship Banner -->
+        <div class="bg-surface-container-low border border-outline-variant rounded p-5 md:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container" role="status">
+                <span class="w-1.5 h-1.5 rounded-full bg-secondary" aria-hidden="true"></span>
+                <span id="home-live-count" class="font-label text-label-sm uppercase" data-design-text-token="label-sm">2 Live Matches</span>
+              </span>
+              <span id="home-event-progress" class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Day 3 · 18 of 24 Events Completed</span>
+            </div>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Live Leaderboard
+            </h1>
+            <p id="home-lead-summary" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Group Green leads by 14 points with six championship finals remaining.
+            </p>
+          </div>
+
+          <button type="button" data-nav="champion-screen" class="bg-surface-container border border-primary rounded p-5 flex items-center justify-between gap-6 shrink-0 hover:bg-surface-container-high transition-colors duration-state-change cursor-pointer text-left">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Overall Leader</span>
+              <div class="flex items-center gap-2">
+                <span id="hero-leader-dot" class="w-3 h-3 rounded-full bg-group-green shrink-0" aria-hidden="true"></span>
+                <span id="hero-leader-name" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Group Green</span>
+              </div>
+              <span id="hero-leader-meta" class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">12 Wins · 8 Gold · 4 Silver</span>
+            </div>
+            <div class="pl-5 border-l border-outline-variant flex flex-col items-end">
+              <span id="hero-leader-pts" class="font-mono text-display-lg-mobile md:text-display-lg text-primary tabular-nums" data-design-text-token="display-lg">148</span>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Points</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- 4-Group Standings Cards -->
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Group Standings</h2>
+            <button type="button" data-nav="points" class="inline-flex items-center gap-1 font-label text-label-lg text-secondary hover:underline cursor-pointer">
+              <span data-design-text-token="label-lg">Full Points Table</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+          <div id="home-standings-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 items-stretch gap-4"></div>
+        </div>
+
+        <!-- Live & Recent Results -->
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Matches</h2>
+            <div class="flex flex-col gap-3 md:items-end">
+              <div id="home-match-status-tabs" role="tablist" aria-label="Filter matches by status" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+            </div>
+          </div>
+          <div id="home-matches-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-stretch gap-4"></div>
+        </div>
+      </section>
+
+      <!-- ==================== PAGE: MATCH SCHEDULE ==================== -->
+      <section data-page="schedule" hidden class="flex flex-col gap-section">
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-mono-sm text-secondary uppercase">Fixtures · Dates & Timings</span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">Match Schedule</h1>
+          <p class="font-body text-body-md md:text-body-lg text-on-surface-variant">Upcoming fixtures, match timings, venues and participating groups.</p>
+        </div>
+        <div id="public-schedule-list" class="flex flex-col gap-3"></div>
+      </section>
+
+      <!-- ==================== PAGE: POINTS TABLE ==================== -->
+      <section data-page="points" hidden class="flex flex-col gap-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">Automatic Rankings · 1st +15 · 2nd +10 · 3rd +5</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">Points Table &amp; Rankings</h1>
+            <p class="font-body text-body-md md:text-body-lg text-on-surface-variant" data-design-text-token="body-lg">Live group-wise wins, gold/silver/bronze medals, and sport-by-sport totals.</p>
+          </div>
+        </div>
+
+        <!-- Overall Rankings Table -->
+        <div class="w-full bg-surface-container-low border border-outline-variant rounded overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-outline-variant bg-surface-container">
+                <th scope="col" class="px-4 py-3.5"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Rank</span></th>
+                <th scope="col" class="px-4 py-3.5"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Group</span></th>
+                <th scope="col" class="px-4 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Wins</span></th>
+                <th scope="col" class="px-4 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Gold</span></th>
+                <th scope="col" class="px-4 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Silver</span></th>
+                <th scope="col" class="px-4 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Bronze</span></th>
+                <th scope="col" class="px-4 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Total Pts</span></th>
+              </tr>
+            </thead>
+            <tbody id="points-table-body" class="divide-y divide-outline-variant"></tbody>
+          </table>
+        </div>
+
+        <!-- Sport Breakdown Matrix -->
+        <div class="flex flex-col gap-4">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Points Breakdown by Sport</h2>
+          <div class="w-full bg-surface-container-low border border-outline-variant rounded overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant bg-surface-container">
+                  <th scope="col" class="px-4 py-3.5"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Group</span></th>
+                  <th scope="col" class="px-3 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Cricket</span></th>
+                  <th scope="col" class="px-3 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Football</span></th>
+                  <th scope="col" class="px-3 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Kho Kho</span></th>
+                  <th scope="col" class="px-3 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Foosball</span></th>
+                  <th scope="col" class="px-3 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">TT</span></th>
+                  <th scope="col" class="px-3 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Chess</span></th>
+                  <th scope="col" class="px-4 py-3.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Total</span></th>
+                </tr>
+              </thead>
+              <tbody id="points-matrix-body" class="divide-y divide-outline-variant"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PAGE: SPORTS ==================== -->
+      <section data-page="sports" hidden class="flex flex-col gap-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <span class="font-mono text-mono-sm text-secondary uppercase" data-design-text-token="mono-sm">6 Competitions · Live &amp; Completed</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">Sports &amp; Matches</h1>
+            <p class="font-body text-body-md md:text-body-lg text-on-surface-variant" data-design-text-token="body-lg">Select a sport to inspect live scores, fixtures, and completed match results.</p>
+          </div>
+          <div id="sports-page-tabs" role="tablist" aria-label="Select sport" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+        </div>
+        <div id="sports-matches-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-stretch gap-4"></div>
+      </section>
+
+      <!-- ==================== PAGE: CHAMPIONS ==================== -->
+      <section data-page="champions" hidden class="flex flex-col gap-section">
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">Hall of Fame · All 6 Competitions</span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">Champions &amp; Winners</h1>
+          <p class="font-body text-body-md md:text-body-lg text-on-surface-variant" data-design-text-token="body-lg">Winner, runner-up, and third-place names across every sport.</p>
+        </div>
+        <div id="champions-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-stretch gap-5"></div>
+      </section>
+
+      <!-- ==================== PAGE: HISTORY ==================== -->
+      <section data-page="history" hidden class="flex flex-col gap-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <span class="font-mono text-mono-sm text-on-surface-variant uppercase" data-design-text-token="mono-sm">Official Match Log</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">Match History</h1>
+            <p class="font-body text-body-md md:text-body-lg text-on-surface-variant" data-design-text-token="body-lg">Every completed match, final score, and points awarded.</p>
+          </div>
+          <label class="flex items-center gap-2 bg-surface-container border border-outline-variant rounded px-3 py-2 w-full md:w-72">
+            <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">search</span>
+            <input id="history-search" type="text" placeholder="Filter sport or group..." class="w-full bg-transparent border-0 p-0 text-on-surface placeholder-on-surface-variant font-body text-body-md focus:ring-0">
+          </label>
+        </div>
+        <div class="w-full bg-surface-container-low border border-outline-variant rounded overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-outline-variant bg-surface-container">
+                <th scope="col" class="px-4 py-3.5"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Sport &amp; Event</span></th>
+                <th scope="col" class="px-4 py-3.5"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Winner</span></th>
+                <th scope="col" class="px-4 py-3.5"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Runner-Up</span></th>
+                <th scope="col" class="px-4 py-3.5"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Result</span></th>
+              </tr>
+            </thead>
+            <tbody id="history-table-body" class="divide-y divide-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ==================== PAGE: FINAL CHAMPION ANNOUNCEMENT ==================== -->
+      <section data-page="champion-screen" hidden class="flex flex-col gap-section max-w-4xl mx-auto">
+        <div class="bg-surface-container border border-primary rounded-lg p-6 md:p-10 flex flex-col items-center text-center gap-6">
+          <div class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-display-lg-mobile md:text-display-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">emoji_events</span>
+          </div>
+          <div class="flex flex-col items-center gap-2">
+            <span id="final-champ-badge" class="px-4 py-1 rounded-full bg-group-green text-on-group-green font-label text-label-sm md:text-label-lg uppercase" data-design-text-token="label-lg">
+              Overall Championship Winner
+            </span>
+            <h1 id="final-champ-name" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">
+              Group Green
+            </h1>
+            <p class="font-body text-body-md md:text-body-lg text-on-surface-variant max-w-xl" data-design-text-token="body-lg">
+              Crowned overall champions of Kiran Medical College&#39;s Celestial Momentum 2026.
+            </p>
+          </div>
+          <div class="w-full pt-5 border-t border-outline-variant grid grid-cols-3 gap-4">
+            <div class="flex flex-col items-center gap-1">
+              <span id="final-champ-pts" class="font-mono text-headline-lg-mobile md:text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">148</span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Points</span>
+            </div>
+            <div class="flex flex-col items-center gap-1">
+              <span id="final-champ-wins" class="font-mono text-headline-lg-mobile md:text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">12</span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Wins</span>
+            </div>
+            <div class="flex flex-col items-center gap-1">
+              <span id="final-champ-medals" class="font-mono text-headline-lg-mobile md:text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">15</span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Medals</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Final Group Podium</h2>
+          <div id="final-podium-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+        </div>
+      </section>
+
+      <!-- ==================== PAGE: ADMIN PANEL ==================== -->
+      <section data-page="admin" hidden class="flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">Organizer Admin Panel</h1>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Publish match results to automatically recalculate group points, rankings, and champions.</p>
+          </div>
+          <div class="flex items-center gap-3 self-start md:self-auto">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container" role="status">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+              <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Organizer Mode Active</span>
+            </span>
+            <button type="button" id="admin-logout" class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-outline text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label text-label-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+              Log out
+            </button>
+          </div>
+        </div>
+
+        <div id="admin-banner" hidden role="status" class="bg-surface-container border border-success rounded p-4 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-success text-title-lg" aria-hidden="true">check_circle</span>
+            <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Result published! Home leaderboard, Points Table, Champions, and History are now updated.</span>
+          </div>
+          <button type="button" data-nav="points" class="font-label text-label-sm text-primary hover:underline shrink-0 cursor-pointer">View Points Table</button>
+        </div>
+
+        <!-- Live and completed match management -->
+        <section class="bg-surface-container-low border border-outline-variant rounded p-5 md:p-6 flex flex-col gap-4">
+          <div><h2 class="font-headline text-headline-md text-on-surface">Manage Live Matches &amp; Results</h2><p class="font-body text-body-md text-on-surface-variant">Edit scores, match details, teams, stage, round, and status for any match.</p></div>
+          <form id="admin-match-edit-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <input id="match-edit-id" type="hidden">
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Sport</span><select id="match-edit-sport" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option>Cricket</option><option>Football</option><option>Kho Kho</option><option>Foosball</option><option>TT</option><option>Chess</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Tournament Stage</span><select id="match-edit-phase" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option>Intra-house</option><option>Inter-house</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Round</span><select id="match-edit-round" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option>League</option><option>Quarter-final</option><option>Semi-final</option><option>Final</option><option>Third-place</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Status</span><select id="match-edit-status" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option value="LIVE">LIVE</option><option value="FINAL">FINAL</option></select></label>
+            <label class="flex flex-col gap-1 sm:col-span-2"><span class="font-label text-label-sm text-on-surface-variant">Match title</span><input id="match-edit-title" required class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Group / Team A</span><select id="match-edit-team-a" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option value="green">Group Green</option><option value="blue">Group Blue</option><option value="red">Group Red</option><option value="yellow">Group Yellow</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Score A</span><input id="match-edit-score-a" required class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Group / Team B</span><select id="match-edit-team-b" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option value="green">Group Green</option><option value="blue">Group Blue</option><option value="red">Group Red</option><option value="yellow">Group Yellow</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Score B</span><input id="match-edit-score-b" required class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1 sm:col-span-2 lg:col-span-4"><span class="font-label text-label-sm text-on-surface-variant">Match notes</span><input id="match-edit-note" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <div class="sm:col-span-2 lg:col-span-4 flex gap-2"><button type="submit" class="px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg">Save Match Changes</button><button type="button" id="match-edit-cancel" class="px-4 py-2.5 rounded border border-outline text-on-surface-variant">Cancel</button></div>
+          </form>
+          <div id="admin-match-list" class="flex flex-col gap-2"></div>
+        </section>
+
+        <!-- Schedule management -->
+        <section class="bg-surface-container-low border border-outline-variant rounded p-5 md:p-6 flex flex-col gap-4">
+          <div>
+            <h2 class="font-headline text-headline-md text-on-surface">Manage Match Schedule</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Add fixtures or edit and remove existing schedule entries.</p>
+          </div>
+          <form id="admin-schedule-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <input id="schedule-id" type="hidden">
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Tournament Stage</span><select id="schedule-phase" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option value="Intra-house">Intra-house</option><option value="Inter-house">Inter-house</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Sport</span><select id="schedule-sport" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option>Cricket</option><option>Football</option><option>Kho Kho</option><option>Foosball</option><option>TT</option><option>Chess</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Match Round</span><select id="schedule-round" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option>League</option><option>Quarter-final</option><option>Semi-final</option><option>Final</option><option>Third-place</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Match title / category</span><input id="schedule-event" required placeholder="Men's Final" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Date</span><input id="schedule-date" type="date" required class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Time</span><input id="schedule-time" type="time" required class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Venue</span><input id="schedule-venue" placeholder="Main Ground" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Team / Group A</span><select id="schedule-team-a" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option value="green">Group Green</option><option value="blue">Group Blue</option><option value="red">Group Red</option><option value="yellow">Group Yellow</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Team / Group B</span><select id="schedule-team-b" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"><option value="blue">Group Blue</option><option value="green">Group Green</option><option value="red">Group Red</option><option value="yellow">Group Yellow</option></select></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Team A number</span><input id="schedule-team-a-number" type="number" min="1" step="1" required placeholder="e.g. 1" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-on-surface-variant">Team B number</span><input id="schedule-team-b-number" type="number" min="1" step="1" required placeholder="e.g. 2" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1 sm:col-span-2"><span class="font-label text-label-sm text-on-surface-variant">Teams display label (optional)</span><input id="schedule-teams" placeholder="Leave blank to show selected groups" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <label class="flex flex-col gap-1 sm:col-span-2"><span class="font-label text-label-sm text-on-surface-variant">Additional details</span><input id="schedule-notes" placeholder="Round, court, or other information" class="rounded bg-surface-container border border-outline-variant text-on-surface px-3 py-2.5"></label>
+            <div class="sm:col-span-2 lg:col-span-4 flex flex-wrap gap-2">
+              <button id="schedule-save-btn" type="submit" class="px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg">Add Match to Schedule</button>
+              <button id="schedule-cancel-edit" type="button" hidden class="px-4 py-2.5 rounded border border-outline text-on-surface-variant">Cancel Edit</button>
+            </div>
+          </form>
+          <div id="admin-schedule-list" class="flex flex-col gap-2"></div>
+        </section>
+
+        <!-- Manual final leaderboard editor -->
+        <section class="bg-surface-container-low border border-outline-variant rounded p-5 md:p-6 flex flex-col gap-4">
+          <div>
+            <h2 class="font-headline text-headline-md text-on-surface">Update Final Leaderboard</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Set the official totals for each group. These values replace the current leaderboard totals.</p>
+          </div>
+          <form id="final-leaderboard-form" class="flex flex-col gap-3">
+            <div class="hidden md:grid md:grid-cols-6 gap-2 px-2 text-label-sm text-on-surface-variant"><span>Group</span><span>Points</span><span>Wins</span><span>Gold</span><span>Silver</span><span>Bronze</span></div>
+            <div id="final-leaderboard-fields" class="flex flex-col gap-3"></div>
+            <button type="submit" class="self-start px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg">Save Final Leaderboard</button>
+          </form>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <form id="admin-form" class="lg:col-span-7 bg-surface-container-low border border-outline-variant rounded p-5 md:p-6 flex flex-col gap-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Sport</span>
+                <select id="adm-sport" class="w-full rounded bg-surface-container border border-outline-variant text-on-surface font-body text-body-md px-3 py-2.5 focus:border-primary focus:ring-primary">
+                  <option value="Cricket">Cricket</option>
+                  <option value="Football">Football</option>
+                  <option value="Kho Kho">Kho Kho</option>
+                  <option value="Foosball">Foosball</option>
+                  <option value="TT">TT</option>
+                  <option value="Chess">Chess</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Event / Round</span>
+                <input id="adm-event" type="text" value="Cricket · Men&#39;s Final" class="w-full rounded bg-surface-container border border-outline-variant text-on-surface font-body text-body-md px-3 py-2.5 focus:border-primary focus:ring-primary">
+              </label>
+            </div>
+
+            <div class="bg-surface-container border border-primary rounded p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-title text-title-md text-primary" data-design-text-token="title-md">1st Place · Winner</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">+15 pts · Gold</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <select id="adm-1st-group" class="adm-group-select w-full rounded bg-surface-container-low border border-outline-variant text-on-surface font-body text-body-md px-3 py-2 focus:border-primary focus:ring-primary">
+                  <option value="green" selected>Group Green</option>
+                  <option value="blue">Group Blue</option>
+                  <option value="red">Group Red</option>
+                  <option value="yellow">Group Yellow</option>
+                </select>
+                <input id="adm-1st-name" type="text" value="KMC Green XI" class="w-full rounded bg-surface-container-low border border-outline-variant text-on-surface font-body text-body-md px-3 py-2 focus:border-primary focus:ring-primary">
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">2nd Place · Runner-Up</span>
+                <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">+10 pts · Silver</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <select id="adm-2nd-group" class="adm-group-select w-full rounded bg-surface-container-low border border-outline-variant text-on-surface font-body text-body-md px-3 py-2 focus:border-primary focus:ring-primary">
+                  <option value="green">Group Green</option>
+                  <option value="blue" selected>Group Blue</option>
+                  <option value="red">Group Red</option>
+                  <option value="yellow">Group Yellow</option>
+                </select>
+                <input id="adm-2nd-name" type="text" value="KMC Blue XI" class="w-full rounded bg-surface-container-low border border-outline-variant text-on-surface font-body text-body-md px-3 py-2 focus:border-primary focus:ring-primary">
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">3rd Place</span>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+5 pts · Bronze</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <select id="adm-3rd-group" class="adm-group-select w-full rounded bg-surface-container-low border border-outline-variant text-on-surface font-body text-body-md px-3 py-2 focus:border-primary focus:ring-primary">
+                  <option value="green">Group Green</option>
+                  <option value="blue">Group Blue</option>
+                  <option value="red" selected>Group Red</option>
+                  <option value="yellow">Group Yellow</option>
+                </select>
+                <input id="adm-3rd-name" type="text" value="KMC Red XI" class="w-full rounded bg-surface-container-low border border-outline-variant text-on-surface font-body text-body-md px-3 py-2 focus:border-primary focus:ring-primary">
+              </div>
+            </div>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Score / Result Summary</span>
+              <input id="adm-summary" type="text" value="184/6 vs 172/8 · Won by 12 runs" class="w-full rounded bg-surface-container border border-outline-variant text-on-surface font-mono text-mono-sm px-3 py-2.5 focus:border-primary focus:ring-primary">
+            </label>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">publish</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Publish Result &amp; Update Points</span>
+            </button>
+          </form>
+
+          <!-- Live Projected Points Preview -->
+          <div class="lg:col-span-5 bg-surface-container-low border border-outline-variant rounded p-5 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Projected Standings</h2>
+              <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Auto-Calculated</span>
+            </div>
+            <div class="w-full bg-surface-container border border-outline-variant rounded overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-outline-variant bg-surface-container-high">
+                    <th scope="col" class="px-4 py-2.5"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Group</span></th>
+                    <th scope="col" class="px-4 py-2.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Current</span></th>
+                    <th scope="col" class="px-4 py-2.5 text-right"><span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">New Total</span></th>
+                  </tr>
+                </thead>
+                <tbody id="adm-preview-body" class="divide-y divide-outline-variant"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Admin Login Overlay -->
+    <div id="admin-login-overlay" hidden class="fixed inset-0 z-50 flex items-center justify-center bg-black/75 backdrop-blur-sm px-4 py-8">
+      <div class="w-full max-w-md bg-surface-container border border-primary/50 rounded-xl shadow-2xl p-6 md:p-8">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-lg bg-primary text-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-2xl" aria-hidden="true">admin_panel_settings</span>
+            </div>
+            <div>
+              <h2 class="font-headline text-headline-md text-on-surface">Admin Login</h2>
+              <p class="font-body text-body-md text-on-surface-variant">Organizer access only</p>
+            </div>
+          </div>
+          <button type="button" id="admin-login-close" class="w-9 h-9 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" aria-label="Close login">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="admin-login-form" class="flex flex-col gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm text-on-surface-variant">Admin email</span>
+            <input id="admin-username" type="email" autocomplete="username" required
+              class="w-full rounded-lg bg-surface-container-low border border-outline text-on-surface font-body text-body-md px-3 py-3 focus:border-primary focus:ring-primary"
+              placeholder="Enter admin email">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm text-on-surface-variant">Password</span>
+            <input id="admin-password" type="password" autocomplete="current-password" required
+              class="w-full rounded-lg bg-surface-container-low border border-outline text-on-surface font-body text-body-md px-3 py-3 focus:border-primary focus:ring-primary"
+              placeholder="Enter password">
+          </label>
+          <p id="admin-login-error" hidden role="alert" class="text-error font-body text-body-md">Incorrect username or password. Please try again.</p>
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-colors font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">lock_open</span>
+            Access Admin Panel
+          </button>
+        </form>
+        <p class="mt-5 text-center font-body text-label-sm text-on-surface-variant">Celestial Momentum · Organizer Portal</p>
+      </div>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Mobile Primary" class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-surface-container-lowest border-t border-outline-variant px-2 py-2 grid grid-cols-5 gap-1">
+      <button type="button" data-nav="home" aria-current="page" class="mob-nav-link flex flex-col items-center justify-center gap-1 py-1 text-primary cursor-pointer">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">leaderboard</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </button>
+      <button type="button" data-nav="points" class="mob-nav-link flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant cursor-pointer">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">table_chart</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Points</span>
+      </button>
+      <button type="button" data-nav="sports" class="mob-nav-link flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant cursor-pointer">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">sports_cricket</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Sports</span>
+      </button>
+      <button type="button" data-nav="champions" class="mob-nav-link flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant cursor-pointer">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">military_tech</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Winners</span>
+      </button>
+      <button type="button" data-nav="schedule" class="mob-nav-link flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant cursor-pointer">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Schedule</span>
+      </button>
+      <button type="button" data-nav="history" class="mob-nav-link flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant cursor-pointer">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">history</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">History</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    (function () {
+      // Supabase project connection. The publishable key is intended for browser use;
+      // database security is enforced by the table's Row Level Security policies.
+      const SUPABASE_URL = 'https://dduloufsnqzebmohmptk.supabase.co';
+      const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_WycaWDfQ6IgXRdf0b30qwA_HbGEmVzF';
+      const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+      const SPORTS = ['All', 'Cricket', 'Football', 'Kho Kho', 'Foosball', 'TT', 'Chess'];
+
+      const state = {
+        page: 'home',
+        sportFilter: 'All',
+        homeMatchFilter: 'All',
+        homeSportCategory: 'All',
+        groups: {
+          green: { key: 'green', name: 'Group Green', dot: 'bg-group-green', badge: 'bg-group-green text-on-group-green', label: 'text-group-green', wins: 12, gold: 8, silver: 4, bronze: 3, pts: 148, bySport: { Cricket: 30, Football: 25, 'Kho Kho': 30, Foosball: 20, TT: 25, Chess: 18 } },
+          blue: { key: 'blue', name: 'Group Blue', dot: 'bg-group-blue', badge: 'bg-group-blue text-on-group-blue', label: 'text-group-blue', wins: 10, gold: 6, silver: 6, bronze: 4, pts: 134, bySport: { Cricket: 25, Football: 30, 'Kho Kho': 20, Foosball: 19, TT: 20, Chess: 20 } },
+          red: { key: 'red', name: 'Group Red', dot: 'bg-group-red', badge: 'bg-group-red text-on-group-red', label: 'text-group-red', wins: 9, gold: 5, silver: 5, bronze: 6, pts: 122, bySport: { Cricket: 20, Football: 20, 'Kho Kho': 17, Foosball: 15, TT: 25, Chess: 25 } },
+          yellow: { key: 'yellow', name: 'Group Yellow', dot: 'bg-group-yellow', badge: 'bg-group-yellow text-on-group-yellow', label: 'text-group-yellow', wins: 7, gold: 3, silver: 6, bronze: 5, pts: 106, bySport: { Cricket: 15, Football: 15, 'Kho Kho': 23, Foosball: 26, TT: 15, Chess: 12 } }
+        },
+        schedule: [],
+        matches: [
+          { sport: 'Cricket', title: 'Cricket · Final', status: 'LIVE', teamA: 'green', scoreA: '184/6 (20.0)', teamB: 'blue', scoreB: '142/5 (16.2)', note: 'Group Blue needs 43 off 22 balls · Main Ground' },
+          { sport: 'TT', title: "TT · Men's Singles Final", status: 'LIVE', teamA: 'red', scoreA: '2', teamB: 'yellow', scoreB: '1', note: 'Set 4: 9–7 · Indoor Hall B' },
+          { sport: 'Football', title: 'Football · Semifinal 2', status: 'FINAL', teamA: 'blue', scoreA: '3', teamB: 'red', scoreB: '1', note: '+10 pts to Group Blue · Turf Arena' },
+          { sport: 'Kho Kho', title: "Kho Kho · Women's Final", status: 'FINAL', teamA: 'green', scoreA: '14', teamB: 'yellow', scoreB: '11', note: 'Champion: Group Green (+15 pts) · Court 1' },
+          { sport: 'Chess', title: 'Chess · Rapid Board 1', status: 'FINAL', teamA: 'red', scoreA: '1', teamB: 'green', scoreB: '0', note: '42 moves · Academic Block' },
+          { sport: 'Foosball', title: 'Foosball · Doubles Final', status: 'FINAL', teamA: 'yellow', scoreA: '10', teamB: 'blue', scoreB: '8', note: 'Champion: Group Yellow (+15 pts) · Lounge' }
+        ],
+        champions: [
+          { sport: 'Cricket', venue: 'Main Ground', first: { name: 'KMC Green XI', group: 'green' }, second: { name: 'KMC Blue XI', group: 'blue' }, third: { name: 'KMC Red XI', group: 'red' } },
+          { sport: 'Football', venue: 'Turf Arena', first: { name: 'Blue Strikers', group: 'blue' }, second: { name: 'Green Rovers', group: 'green' }, third: { name: 'Red United', group: 'red' } },
+          { sport: 'Kho Kho', venue: 'Court 1', first: { name: 'Ananya Verma & Squad', group: 'green' }, second: { name: 'Neha Patel & Squad', group: 'yellow' }, third: { name: 'Pooja Joshi & Squad', group: 'blue' } },
+          { sport: 'Foosball', venue: 'Student Lounge', first: { name: 'Rohan Nair & Siddharth', group: 'yellow' }, second: { name: 'Vikram Rao & Dev', group: 'blue' }, third: { name: 'Arjun Sen & Om', group: 'green' } },
+          { sport: 'TT', venue: 'Indoor Hall B', first: { name: 'Aarav Mehta', group: 'red' }, second: { name: 'Ishaan Kulkarni', group: 'green' }, third: { name: 'Tanya Bansal', group: 'blue' } },
+          { sport: 'Chess', venue: 'Academic Block', first: { name: 'Diya Kapoor', group: 'red' }, second: { name: 'Kabir Shah', group: 'green' }, third: { name: 'Meera Iyer', group: 'blue' } }
+        ]
+      };
+
+      state.schedule.forEach(function (m) {
+        if (!m.status) m.status = 'UPCOMING';
+        if (!m.teamA) m.teamA = 'green';
+        if (!m.teamB) m.teamB = 'blue';
+      });
+
+      state.matches.forEach(function (m, index) {
+        if (!m.id) m.id = 'match-' + (index + 1);
+        if (!m.phase) m.phase = 'Inter-house';
+        if (!m.round) m.round = /semi/i.test(m.title) ? 'Semi-final' : (/final/i.test(m.title) ? 'Final' : 'League');
+      });
+
+      // Organizer access is handled by Supabase Auth. No credentials are stored in this file.
+      let adminAuthenticated = false;
+      let realtimeChannel = null;
+
+      function openAdminLogin() {
+        const overlay = document.getElementById('admin-login-overlay');
+        overlay.removeAttribute('hidden');
+        document.getElementById('admin-login-error').setAttribute('hidden', '');
+        document.getElementById('admin-login-form').reset();
+        setTimeout(function () { document.getElementById('admin-username').focus(); }, 0);
+      }
+
+      function closeAdminLogin() {
+        document.getElementById('admin-login-overlay').setAttribute('hidden', '');
+      }
+
+      function applyRemotePayload(payload) {
+        if (!payload || typeof payload !== 'object') return;
+        if (Array.isArray(payload.schedule)) state.schedule = payload.schedule;
+        if (Array.isArray(payload.matches)) state.matches = payload.matches;
+        if (payload.groups && typeof payload.groups === 'object') {
+          Object.keys(state.groups).forEach(function (key) {
+            if (payload.groups[key]) state.groups[key] = Object.assign({}, state.groups[key], payload.groups[key], {
+              bySport: Object.assign({}, state.groups[key].bySport || {}, payload.groups[key].bySport || {})
+            });
+          });
+        }
+        if (Array.isArray(payload.champions)) state.champions = payload.champions;
+        state.schedule.forEach(function (fixture) {
+          if (!fixture.status) fixture.status = 'UPCOMING';
+          if (!fixture.teamA) fixture.teamA = 'green';
+          if (!fixture.teamB) fixture.teamB = 'blue';
+        });
+        state.matches.forEach(function (match, index) {
+          if (!match.id) match.id = 'match-' + (index + 1);
+          if (!match.phase) match.phase = 'Inter-house';
+          if (!match.round) match.round = /semi/i.test(match.title || '') ? 'Semi-final' : (/final/i.test(match.title || '') ? 'Final' : 'League');
+        });
+      }
+
+      async function loadAdminData() {
+        const { data, error } = await supabaseClient
+          .from('site_data').select('payload').eq('id', true).maybeSingle();
+        if (error) throw error;
+        if (data && data.payload && Object.keys(data.payload).length) {
+          applyRemotePayload(data.payload);
+        }
+        // If payload is empty, keep the built-in starter content in memory.
+        // The first authenticated organizer edit will publish it to Supabase.
+      }
+
+      async function saveAdminData() {
+        const payload = {
+          schedule: state.schedule,
+          matches: state.matches,
+          groups: state.groups,
+          champions: state.champions
+        };
+        const { error } = await supabaseClient.from('site_data').upsert({
+          id: true, payload: payload, updated_at: new Date().toISOString()
+        }, { onConflict: 'id' });
+        if (error) {
+          console.error('Could not save website data to Supabase.', error);
+          alert('Could not save changes. Please check your internet connection and admin access, then try again.');
+          return false;
+        }
+      }
+
+      async function initializeWebsite() {
+        try {
+          await loadAdminData();
+        } catch (err) {
+          console.error('Could not load website data from Supabase.', err);
+          alert('Could not connect to the live database. Please refresh the page or check the Supabase setup.');
+        }
+        renderAll();
+        realtimeChannel = supabaseClient.channel('site-data-live')
+          .on('postgres_changes', { event: '*', schema: 'public', table: 'site_data' }, function (event) {
+            if (event.new && event.new.payload) {
+              applyRemotePayload(event.new.payload);
+              renderAll();
+            }
+          }).subscribe();
+        const { data: sessionData } = await supabaseClient.auth.getSession();
+        adminAuthenticated = !!(sessionData && sessionData.session);
+        supabaseClient.auth.onAuthStateChange(function (_event, session) {
+          adminAuthenticated = !!session;
+          if (!adminAuthenticated && state.page === 'admin') switchPage('home');
+        });
+      }
+
+      function sortedGroups() {
+        return Object.values(state.groups).sort(function (a, b) { return b.pts - a.pts; });
+      }
+
+      function renderSportTabs(containerId) {
+        const el = document.getElementById(containerId);
+        if (!el) return;
+        el.innerHTML = SPORTS.map(function (s) {
+          const active = state.sportFilter === s;
+          const cls = active
+            ? 'bg-primary text-on-primary'
+            : 'bg-surface-container text-on-surface-variant border border-outline-variant hover:text-on-surface';
+          return '<button type="button" role="tab" aria-selected="' + (active ? 'true' : 'false') + '" data-sport-filter="' + s + '" class="shrink-0 px-3.5 py-1.5 rounded-full transition-colors duration-state-change cursor-pointer ' + cls + '"><span class="font-label text-label-sm" data-design-text-token="label-sm">' + s + '</span></button>';
+        }).join('');
+        el.querySelectorAll('[data-sport-filter]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.sportFilter = btn.getAttribute('data-sport-filter');
+            renderAll();
+          });
+        });
+      }
+
+      function renderHomeSportCategoryTabs() {
+        const host = document.getElementById('home-sport-category-tabs');
+        const categories = [
+          { key: 'All', label: 'All sports' },
+          { key: 'Indoor', label: 'Indoor · Foosball / Chess / TT' },
+          { key: 'Outdoor', label: 'Outdoor · Cricket / Football / Kho Kho' }
+        ];
+        host.innerHTML = categories.map(function (item) {
+          const active = state.homeSportCategory === item.key;
+          const cls = active ? 'bg-secondary-container text-on-secondary-container' : 'bg-surface-container text-on-surface-variant border border-outline-variant hover:text-on-surface';
+          return '<button type="button" role="tab" aria-selected="' + (active ? 'true' : 'false') + '" data-home-sport-category="' + item.key + '" class="shrink-0 px-3.5 py-1.5 rounded-full transition-colors cursor-pointer ' + cls + '"><span class="font-label text-label-sm">' + item.label + '</span></button>';
+        }).join('');
+      }
+
+      function renderHomeMatchStatusTabs() {
+        const host = document.getElementById('home-match-status-tabs');
+        const tabs = [
+          { key: 'All', label: 'All' },
+          { key: 'LIVE', label: 'Live' },
+          { key: 'FINAL', label: 'Completed' },
+          { key: 'UPCOMING', label: 'Upcoming' }
+        ];
+        host.className = 'inline-flex flex-wrap items-center gap-1 rounded-lg border border-outline-variant bg-surface-container-low p-1';
+        host.innerHTML = tabs.map(function (tab) {
+          const active = state.homeMatchFilter === tab.key;
+          const cls = active
+            ? 'bg-primary text-on-primary shadow-sm'
+            : 'bg-transparent text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface';
+          const count = tab.key === 'UPCOMING'
+            ? state.schedule.filter(function (m) { return (m.status || 'UPCOMING') === 'UPCOMING'; }).length
+            : (tab.key === 'All'
+                ? state.matches.length + state.schedule.filter(function (m) { return (m.status || 'UPCOMING') === 'UPCOMING'; }).length
+                : state.matches.filter(function (m) { return m.status === tab.key; }).length);
+          return '<button type="button" role="tab" aria-selected="' + (active ? 'true' : 'false') + '" data-home-match-filter="' + tab.key + '" class="shrink-0 px-4 py-2 rounded-md transition-colors cursor-pointer font-label text-label-sm ' + cls + '">' + tab.label + ' <span class="opacity-75">(' + count + ')</span></button>';
+        }).join('');
+      }
+
+      function renderUpcomingHomeCard(fixture) {
+        const groupA = state.groups[fixture.teamA || 'green'];
+        const groupB = state.groups[fixture.teamB || 'blue'];
+        return '<article class="h-full border border-primary/40 bg-surface-container-low rounded p-4 flex flex-col justify-between gap-3">' +
+          '<header class="flex items-center justify-between gap-2"><span class="font-label text-label-sm text-primary uppercase">' + escapeHtml(fixture.sport || 'Match') + ' · ' + escapeHtml(fixture.round || 'League') + '</span><span class="px-2.5 py-1 rounded-full bg-yellow-200 text-yellow-900 font-label text-label-sm">UPCOMING</span></header>' +
+          '<div class="font-title text-title-md text-on-surface">' + escapeHtml(fixture.event || 'Scheduled Match') + '</div>' +
+          '<div class="flex items-center justify-between gap-2"><span class="font-title text-title-md ' + groupA.label + '">' + escapeHtml(groupA.name) + ' <span class="text-sm opacity-80">Team ' + escapeHtml(fixture.teamANumber || '—') + '</span></span><span class="font-label text-label-sm text-on-surface-variant">VS</span><span class="font-title text-title-md ' + groupB.label + '">' + escapeHtml(groupB.name) + ' <span class="text-sm opacity-80">Team ' + escapeHtml(fixture.teamBNumber || '—') + '</span></span></div>' +
+          '<footer class="pt-2 border-t border-outline-variant"><p class="font-mono text-mono-sm text-primary">' + escapeHtml(fixture.date) + ' · ' + escapeHtml(fixture.time) + '</p><p class="font-body text-body-sm text-on-surface-variant">' + escapeHtml(fixture.venue || 'Venue to be announced') + '</p></footer>' +
+          '</article>';
+      }
+
+      function renderMatchCard(m) {
+        const gA = state.groups[m.teamA];
+        const gB = state.groups[m.teamB];
+        const isLive = m.status === 'LIVE';
+        const badgeHtml = isLive
+          ? '<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-red-600 text-white"><span class="w-1.5 h-1.5 rounded-full bg-white" aria-hidden="true"></span><span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">LIVE</span></span>'
+          : '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-blue-600 text-white"><span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">COMPLETED</span></span>';
+        const borderCls = isLive ? 'bg-surface-container border-secondary-container' : 'bg-surface-container-low border-outline-variant';
+        return '<article class="h-full border rounded p-4 flex flex-col justify-between gap-3 ' + borderCls + '">' +
+          '<header class="flex items-center justify-between gap-2"><span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">' + m.title + '</span>' + badgeHtml + '</header>' +
+          '<div class="flex flex-col gap-2">' +
+            '<div class="flex items-center justify-between gap-2"><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full ' + gA.dot + ' shrink-0" aria-hidden="true"></span><span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">' + gA.name + (m.teamANumber ? ' <span class="text-sm opacity-80">Team ' + escapeHtml(m.teamANumber) + '</span>' : '') + '</span></div><span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">' + m.scoreA + '</span></div>' +
+            '<div class="flex items-center justify-between gap-2"><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full ' + gB.dot + ' shrink-0" aria-hidden="true"></span><span class="font-title text-title-md text-on-surface-variant" data-design-text-token="title-md">' + gB.name + (m.teamBNumber ? ' <span class="text-sm opacity-80">Team ' + escapeHtml(m.teamBNumber) + '</span>' : '') + '</span></div><span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">' + m.scoreB + '</span></div>' +
+          '</div>' +
+          '<footer class="pt-2 border-t border-outline-variant"><p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">' + m.note + '</p></footer>' +
+        '</article>';
+      }
+
+      function escapeHtml(value) {
+        return String(value == null ? '' : value).replace(/[&<>"']/g, function (ch) {
+          return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch];
+        });
+      }
+
+      function renderSchedule() {
+        const sorted = state.schedule.slice().sort(function (a, b) {
+          return (a.date + 'T' + a.time).localeCompare(b.date + 'T' + b.time);
+        });
+        const publicList = document.getElementById('public-schedule-list');
+        const adminList = document.getElementById('admin-schedule-list');
+        const empty = '<div class="bg-surface-container-low border border-outline-variant rounded p-5 text-on-surface-variant font-body text-body-md">No matches scheduled yet. The organizer will publish fixtures here.</div>';
+        function renderCategory(phaseMatches, status, title, badgeClass) {
+          const categoryMatches = phaseMatches.filter(function (m) { return (m.status || 'UPCOMING') === status; });
+          if (!categoryMatches.length) return '';
+          const sports = Array.from(new Set(categoryMatches.map(function (m) { return m.sport || 'Other'; })));
+          return '<section class="flex flex-col gap-3"><header class="flex items-center gap-3"><h3 class="font-headline text-headline-sm text-on-surface">' + title + '</h3><span class="px-3 py-1 rounded-full text-label-sm font-label ' + badgeClass + '">' + categoryMatches.length + '</span></header>' +
+            sports.map(function (sport) {
+              const sportMatches = categoryMatches.filter(function (m) { return (m.sport || 'Other') === sport; });
+              const rounds = ['League', 'Quarter-final', 'Semi-final', 'Third-place', 'Final'];
+              const roundGroups = rounds.map(function (round) {
+                const items = sportMatches.filter(function (m) { return (m.round || 'League') === round; });
+                if (!items.length) return '';
+                return '<div class="flex flex-col gap-2"><h4 class="font-title text-title-md text-on-surface-variant border-b border-outline-variant pb-1">' + round + '</h4>' +
+                  items.map(function (m) {
+                    const linked = state.matches.find(function (match) { return match.id === m.matchId; });
+                    const scoreLine = linked ? '<p class="font-mono text-mono-md text-primary">' + escapeHtml(state.groups[linked.teamA].name) + ' Team ' + escapeHtml(linked.teamANumber || m.teamANumber || '—') + ' ' + escapeHtml(linked.scoreA) + ' — ' + escapeHtml(linked.scoreB) + ' ' + escapeHtml(state.groups[linked.teamB].name) + ' Team ' + escapeHtml(linked.teamBNumber || m.teamBNumber || '—') + '</p>' : '';
+                    const statusBadge = status === 'LIVE' ? '<span class="px-2 py-1 rounded-full bg-red-600 text-white text-label-sm font-label">LIVE</span>' : (status === 'FINISHED' ? '<span class="px-2 py-1 rounded-full bg-blue-600 text-white text-label-sm font-label">COMPLETED</span>' : '<span class="px-2 py-1 rounded-full bg-yellow-200 text-yellow-900 text-label-sm font-label">UPCOMING</span>');
+                    return '<article class="bg-surface-container-low border border-outline-variant rounded-lg p-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3"><div class="flex flex-col gap-1"><div class="flex items-center gap-2 flex-wrap"><span class="font-label text-label-sm text-secondary uppercase">' + escapeHtml(m.event || sport) + '</span>' + statusBadge + '</div><h4 class="font-title text-title-lg text-on-surface">' + escapeHtml(m.teams || (state.groups[m.teamA].name + ' vs ' + state.groups[m.teamB].name)) + '<div class="text-label-sm mt-1"><span class="' + state.groups[m.teamA].label + '">' + escapeHtml(state.groups[m.teamA].name) + ' · Team ' + escapeHtml(m.teamANumber || '—') + '</span><span class="text-on-surface-variant"> vs </span><span class="' + state.groups[m.teamB].label + '">' + escapeHtml(state.groups[m.teamB].name) + ' · Team ' + escapeHtml(m.teamBNumber || '—') + '</span></div>' + '</h4>' + scoreLine + '<p class="font-body text-body-md text-on-surface-variant">' + escapeHtml(m.venue || 'Venue to be announced') + (m.notes ? ' · ' + escapeHtml(m.notes) : '') + '</p></div><div class="md:text-right shrink-0"><div class="font-mono text-mono-md text-primary">' + escapeHtml(m.time) + '</div><div class="font-label text-label-sm text-on-surface-variant">' + escapeHtml(m.date) + '</div></div></article>';
+                  }).join('') + '</div>';
+              }).join('');
+              return '<div class="flex flex-col gap-3"><h4 class="font-headline text-headline-sm text-on-surface">' + escapeHtml(sport) + '</h4>' + roundGroups + '</div>';
+            }).join('') + '</section>';
+        }
+        function renderStage(phase) {
+          const phaseMatches = sorted.filter(function (m) { return (m.phase || 'Intra-house') === phase; });
+          if (!phaseMatches.length) return '';
+          return '<section class="rounded-xl border-2 ' + (phase === 'Intra-house' ? 'border-secondary bg-secondary-container/10' : 'border-primary bg-primary-container/10') + ' p-4 md:p-5 flex flex-col gap-5">' +
+            '<header class="flex items-center justify-between gap-3 flex-wrap"><h2 class="font-headline text-headline-md ' + (phase === 'Intra-house' ? 'text-secondary' : 'text-primary') + '">' + phase + ' Tournament</h2><span class="px-3 py-1 rounded-full text-label-sm font-label uppercase ' + (phase === 'Intra-house' ? 'bg-secondary-container text-on-secondary-container' : 'bg-primary text-on-primary') + '">' + (phase === 'Intra-house' ? 'House vs House' : 'Inter-house Finals') + '</span></header>' +
+            renderCategory(phaseMatches, 'UPCOMING', 'Upcoming Matches', 'bg-surface-container-high text-on-surface-variant') +
+            renderCategory(phaseMatches, 'LIVE', 'Live Matches', 'bg-secondary-container text-on-secondary-container') +
+            renderCategory(phaseMatches, 'FINISHED', 'Finished Matches', 'bg-success text-on-success') +
+          '</section>';
+        }
+        publicList.innerHTML = ['Intra-house', 'Inter-house'].map(renderStage).join('') || empty;
+        adminList.innerHTML = sorted.length ? sorted.map(function (m) {
+          const status = m.status || 'UPCOMING';
+          const startButton = status === 'UPCOMING' ? '<button type="button" data-schedule-start="' + m.id + '" class="px-3 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Start match</button>' : '';
+          return '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-surface-container border border-outline-variant rounded p-3"><div><div class="font-title text-title-md text-on-surface">' + escapeHtml(m.phase || 'Intra-house') + ' · ' + escapeHtml(m.sport || '') + ' · ' + escapeHtml(m.round || 'League') + ' · ' + escapeHtml(status) + '</div><div class="font-title text-title-md text-on-surface">' + escapeHtml(m.event) + '</div><div class="font-body text-body-md text-on-surface-variant">' + escapeHtml(m.date) + ' · ' + escapeHtml(m.time) + ' · ' + escapeHtml(m.venue) + '</div><div class="font-body text-body-md text-on-surface-variant">' + escapeHtml(m.teams || (state.groups[m.teamA].name + ' vs ' + state.groups[m.teamB].name)) + '<div class="text-label-sm mt-1"><span class="' + state.groups[m.teamA].label + '">' + escapeHtml(state.groups[m.teamA].name) + ' · Team ' + escapeHtml(m.teamANumber || '—') + '</span><span class="text-on-surface-variant"> vs </span><span class="' + state.groups[m.teamB].label + '">' + escapeHtml(state.groups[m.teamB].name) + ' · Team ' + escapeHtml(m.teamBNumber || '—') + '</span></div>' + '</div></div><div class="flex flex-wrap gap-2 shrink-0">' + startButton + '<button type="button" data-schedule-edit="' + m.id + '" class="px-3 py-2 rounded border border-outline text-secondary font-label text-label-sm">Edit</button><button type="button" data-schedule-delete="' + m.id + '" class="px-3 py-2 rounded border border-error/50 text-error font-label text-label-sm">Delete</button></div></div>';
+        }).join('') : empty;
+      }
+
+      function renderAdminMatches() {
+        const host = document.getElementById('admin-match-list');
+        host.innerHTML = state.matches.map(function (m) {
+          const finishButton = m.status === 'LIVE' ? '<button type="button" data-match-finish="' + m.id + '" class="px-3 py-2 rounded bg-success text-on-success font-label text-label-sm">Finish match</button>' : '';
+          return '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-surface-container border border-outline-variant rounded p-3"><div><div class="font-title text-title-md text-on-surface">' + escapeHtml(m.title) + '</div><div class="font-body text-body-md text-on-surface-variant">' + escapeHtml(m.phase || 'Inter-house') + ' · ' + escapeHtml(m.round || 'League') + ' · ' + escapeHtml(m.sport) + ' · ' + escapeHtml(m.status) + '</div><div class="font-mono text-mono-sm text-primary">' + escapeHtml(state.groups[m.teamA].name) + ' ' + escapeHtml(m.scoreA) + ' — ' + escapeHtml(m.scoreB) + ' ' + escapeHtml(state.groups[m.teamB].name) + '</div></div><div class="flex flex-wrap gap-2"><button type="button" data-match-edit="' + m.id + '" class="px-3 py-2 rounded border border-outline text-secondary font-label text-label-sm">Update score</button>' + finishButton + '<button type="button" data-match-delete="' + m.id + '" class="px-3 py-2 rounded border border-error/50 text-error font-label text-label-sm">Delete</button></div></div>';
+        }).join('') || '<p class="text-on-surface-variant font-body text-body-md">No live or finished matches yet.</p>';
+      }
+
+      function renderFinalLeaderboardFields() {
+        const host = document.getElementById('final-leaderboard-fields');
+        host.innerHTML = Object.values(state.groups).map(function (g) {
+          return '<div class="grid grid-cols-2 md:grid-cols-6 gap-2 items-center bg-surface-container rounded p-3">' +
+            '<div class="col-span-2 md:col-span-1 font-title text-title-md ' + g.label + '">' + g.name + '</div>' +
+            '<label class="flex flex-col gap-1"><span class="md:hidden text-label-sm text-on-surface-variant">Points</span><input type="number" min="0" required data-lb="' + g.key + '" data-field="pts" value="' + g.pts + '" class="w-full rounded bg-surface-container-low border border-outline-variant text-on-surface px-2 py-2"></label>' +
+            '<label class="flex flex-col gap-1"><span class="md:hidden text-label-sm text-on-surface-variant">Wins</span><input type="number" min="0" required data-lb="' + g.key + '" data-field="wins" value="' + g.wins + '" class="w-full rounded bg-surface-container-low border border-outline-variant text-on-surface px-2 py-2"></label>' +
+            '<label class="flex flex-col gap-1"><span class="md:hidden text-label-sm text-on-surface-variant">Gold</span><input type="number" min="0" required data-lb="' + g.key + '" data-field="gold" value="' + g.gold + '" class="w-full rounded bg-surface-container-low border border-outline-variant text-on-surface px-2 py-2"></label>' +
+            '<label class="flex flex-col gap-1"><span class="md:hidden text-label-sm text-on-surface-variant">Silver</span><input type="number" min="0" required data-lb="' + g.key + '" data-field="silver" value="' + g.silver + '" class="w-full rounded bg-surface-container-low border border-outline-variant text-on-surface px-2 py-2"></label>' +
+            '<label class="flex flex-col gap-1"><span class="md:hidden text-label-sm text-on-surface-variant">Bronze</span><input type="number" min="0" required data-lb="' + g.key + '" data-field="bronze" value="' + g.bronze + '" class="w-full rounded bg-surface-container-low border border-outline-variant text-on-surface px-2 py-2"></label></div>';
+        }).join('');
+      }
+
+      function renderAll() {
+        const ranked = sortedGroups();
+        const leader = ranked[0];
+        const runner = ranked[1];
+        const leadGap = leader.pts - runner.pts;
+
+        // Home Hero
+        document.getElementById('hero-leader-dot').className = 'w-3 h-3 rounded-full shrink-0 ' + leader.dot;
+        document.getElementById('hero-leader-name').textContent = leader.name;
+        document.getElementById('hero-leader-meta').textContent = leader.wins + ' Wins · ' + leader.gold + ' Gold · ' + leader.silver + ' Silver';
+        document.getElementById('hero-leader-pts').textContent = String(leader.pts);
+        document.getElementById('home-lead-summary').textContent = leader.name + ' leads ' + runner.name + ' by ' + leadGap + ' points across all six sports.';
+
+        // Home Standings Grid
+        document.getElementById('home-standings-grid').innerHTML = ranked.map(function (g, idx) {
+          const isFirst = idx === 0;
+          const cardCls = isFirst ? 'bg-surface-container border-primary' : 'bg-surface-container-low border-outline-variant';
+          const ptsCls = isFirst ? 'text-primary' : 'text-on-surface';
+          return '<article class="h-full border rounded p-5 flex flex-col justify-between gap-4 ' + cardCls + '">' +
+            '<header class="flex items-center justify-between gap-2"><div class="flex items-center gap-2"><span class="px-2 py-0.5 rounded font-mono text-mono-sm tabular-nums ' + g.badge + '" data-design-text-token="mono-sm">#' + (idx + 1) + '</span><h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">' + g.name + '</h3></div></header>' +
+            '<div class="flex items-baseline justify-between gap-2"><span class="font-mono text-mono-lg tabular-nums ' + ptsCls + '" data-design-text-token="mono-lg">' + g.pts + '</span><span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">pts</span></div>' +
+            '<footer class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2"><span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">' + g.wins + ' Wins</span><span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">' + g.gold + 'G · ' + g.silver + 'S · ' + g.bronze + 'B</span></footer>' +
+          '</article>';
+        }).join('');
+
+        // Home match status filters: scheduled fixtures move to Live when started,
+        // then to Completed when finished. Scores refresh from the admin Save action.
+        renderHomeMatchStatusTabs();
+        renderSportTabs('sports-page-tabs');
+        const sportMatches = state.matches;
+        let homeCards = [];
+        if (state.homeMatchFilter === 'UPCOMING') {
+          homeCards = state.schedule.filter(function (fixture) {
+            return (fixture.status || 'UPCOMING') === 'UPCOMING' &&
+              true;
+          }).sort(function (a, b) {
+            return (a.date + 'T' + a.time).localeCompare(b.date + 'T' + b.time);
+          }).map(renderUpcomingHomeCard);
+        } else {
+          const filtered = sportMatches.filter(function (m) {
+            return state.homeMatchFilter === 'All' || m.status === state.homeMatchFilter;
+          });
+          homeCards = filtered.map(renderMatchCard);
+          if (state.homeMatchFilter === 'All') {
+            const upcoming = state.schedule.filter(function (fixture) {
+              return (fixture.status || 'UPCOMING') === 'UPCOMING' &&
+                true;
+            }).sort(function (a, b) {
+              return (a.date + 'T' + a.time).localeCompare(b.date + 'T' + b.time);
+            });
+            homeCards = homeCards.concat(upcoming.map(renderUpcomingHomeCard));
+          }
+        }
+        document.getElementById('home-matches-grid').innerHTML = homeCards.length
+          ? homeCards.join('')
+          : '<div class="col-span-full bg-surface-container-low border border-outline-variant rounded p-5 text-on-surface-variant font-body text-body-md">No ' + (state.homeMatchFilter === 'UPCOMING' ? 'upcoming scheduled' : state.homeMatchFilter === 'FINAL' ? 'completed' : state.homeMatchFilter === 'LIVE' ? 'live' : '') + ' matches to display yet.</div>';
+        const visibleSportMatches = state.sportFilter === 'All'
+          ? sportMatches
+          : sportMatches.filter(function (m) { return m.sport === state.sportFilter; });
+        const matchHtml = visibleSportMatches.map(renderMatchCard).join('') ||
+          '<div class="col-span-full bg-surface-container-low border border-outline-variant rounded p-5 text-on-surface-variant font-body text-body-md">No matches for this sport yet.</div>';
+        document.getElementById('sports-matches-grid').innerHTML = matchHtml;
+
+        // Points Table
+        document.getElementById('points-table-body').innerHTML = ranked.map(function (g, idx) {
+          return '<tr class="hover:bg-surface-container transition-colors duration-state-change">' +
+            '<td class="px-4 py-3.5"><span class="px-2 py-0.5 rounded font-mono text-mono-sm tabular-nums ' + g.badge + '" data-design-text-token="mono-sm">#0' + (idx + 1) + '</span></td>' +
+            '<td class="px-4 py-3.5"><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full ' + g.dot + ' shrink-0" aria-hidden="true"></span><span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">' + g.name + '</span></div></td>' +
+            '<td class="px-4 py-3.5 text-right"><span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">' + g.wins + '</span></td>' +
+            '<td class="px-4 py-3.5 text-right"><span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">' + g.gold + '</span></td>' +
+            '<td class="px-4 py-3.5 text-right"><span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">' + g.silver + '</span></td>' +
+            '<td class="px-4 py-3.5 text-right"><span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">' + g.bronze + '</span></td>' +
+            '<td class="px-4 py-3.5 text-right"><span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">' + g.pts + '</span></td>' +
+          '</tr>';
+        }).join('');
+
+        // Points Matrix
+        document.getElementById('points-matrix-body').innerHTML = ranked.map(function (g) {
+          return '<tr class="hover:bg-surface-container transition-colors duration-state-change">' +
+            '<td class="px-4 py-3.5"><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full ' + g.dot + ' shrink-0" aria-hidden="true"></span><span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">' + g.name + '</span></div></td>' +
+            '<td class="px-3 py-3.5 text-right"><span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">' + g.bySport.Cricket + '</span></td>' +
+            '<td class="px-3 py-3.5 text-right"><span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">' + g.bySport.Football + '</span></td>' +
+            '<td class="px-3 py-3.5 text-right"><span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">' + g.bySport['Kho Kho'] + '</span></td>' +
+            '<td class="px-3 py-3.5 text-right"><span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">' + g.bySport.Foosball + '</span></td>' +
+            '<td class="px-3 py-3.5 text-right"><span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">' + g.bySport.TT + '</span></td>' +
+            '<td class="px-3 py-3.5 text-right"><span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">' + g.bySport.Chess + '</span></td>' +
+            '<td class="px-4 py-3.5 text-right"><span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">' + g.pts + '</span></td>' +
+          '</tr>';
+        }).join('');
+
+        // Champions
+        document.getElementById('champions-grid').innerHTML = state.champions.map(function (c) {
+          const g1 = state.groups[c.first.group];
+          const g2 = state.groups[c.second.group];
+          const g3 = state.groups[c.third.group];
+          return '<article class="h-full bg-surface-container-low border border-outline-variant rounded p-5 flex flex-col justify-between gap-4">' +
+            '<header class="flex items-center justify-between gap-2 pb-3 border-b border-outline-variant"><h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">' + c.sport + '</h2><span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">' + c.venue + '</span></header>' +
+            '<div class="flex flex-col gap-3">' +
+              '<div class="flex items-center justify-between gap-2"><div class="flex items-center gap-2"><span class="px-2 py-0.5 rounded bg-primary/15 text-primary font-mono text-mono-sm" data-design-text-token="mono-sm">1st</span><span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">' + c.first.name + '</span></div><span class="font-label text-label-sm ' + g1.label + '" data-design-text-token="label-sm">' + g1.name + '</span></div>' +
+              '<div class="flex items-center justify-between gap-2"><div class="flex items-center gap-2"><span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-mono text-mono-sm" data-design-text-token="mono-sm">2nd</span><span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">' + c.second.name + '</span></div><span class="font-label text-label-sm ' + g2.label + '" data-design-text-token="label-sm">' + g2.name + '</span></div>' +
+              '<div class="flex items-center justify-between gap-2"><div class="flex items-center gap-2"><span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-mono text-mono-sm" data-design-text-token="mono-sm">3rd</span><span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">' + c.third.name + '</span></div><span class="font-label text-label-sm ' + g3.label + '" data-design-text-token="label-sm">' + g3.name + '</span></div>' +
+            '</div>' +
+          '</article>';
+        }).join('');
+
+        // History
+        renderHistory();
+
+        // Final Champion Screen
+        document.getElementById('final-champ-badge').className = 'px-4 py-1 rounded-full font-label text-label-sm md:text-label-lg uppercase ' + leader.badge;
+        document.getElementById('final-champ-name').textContent = leader.name;
+        document.getElementById('final-champ-pts').textContent = String(leader.pts);
+        document.getElementById('final-champ-wins').textContent = String(leader.wins);
+        document.getElementById('final-champ-medals').textContent = String(leader.gold + leader.silver + leader.bronze);
+        document.getElementById('final-podium-grid').innerHTML = ranked.map(function (g, idx) {
+          const border = idx === 0 ? 'bg-surface-container border-primary' : 'bg-surface-container-low border-outline-variant';
+          return '<div class="border rounded p-4 flex flex-col justify-between gap-3 ' + border + '">' +
+            '<div class="flex items-center justify-between gap-2"><span class="px-2 py-0.5 rounded font-mono text-mono-sm tabular-nums ' + g.badge + '" data-design-text-token="mono-sm">#' + (idx + 1) + '</span><span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">' + g.pts + ' pts</span></div>' +
+            '<span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">' + g.name + '</span>' +
+          '</div>';
+        }).join('');
+
+        // Schedule and manual leaderboard editor
+        renderSchedule();
+        renderAdminMatches();
+        renderFinalLeaderboardFields();
+
+        // Admin Preview
+        renderAdminPreview();
+      }
+
+      function renderHistory() {
+        const q = (document.getElementById('history-search').value || '').toLowerCase();
+        const completed = state.matches.filter(function (m) {
+          if (m.status !== 'FINAL') return false;
+          if (!q) return true;
+          const gA = state.groups[m.teamA].name.toLowerCase();
+          const gB = state.groups[m.teamB].name.toLowerCase();
+          return m.title.toLowerCase().includes(q) || gA.includes(q) || gB.includes(q) || m.note.toLowerCase().includes(q);
+        });
+        document.getElementById('history-table-body').innerHTML = completed.map(function (m) {
+          const gA = state.groups[m.teamA];
+          const gB = state.groups[m.teamB];
+          return '<tr class="hover:bg-surface-container transition-colors duration-state-change">' +
+            '<td class="px-4 py-3.5"><span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">' + m.title + '</span></td>' +
+            '<td class="px-4 py-3.5"><span class="font-label text-label-lg ' + gA.label + '" data-design-text-token="label-lg">' + gA.name + ' (' + m.scoreA + ')</span></td>' +
+            '<td class="px-4 py-3.5"><span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">' + gB.name + ' (' + m.scoreB + ')</span></td>' +
+            '<td class="px-4 py-3.5"><span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">' + m.note + '</span></td>' +
+          '</tr>';
+        }).join('');
+      }
+
+      function renderAdminPreview() {
+        const g1 = document.getElementById('adm-1st-group').value;
+        const g2 = document.getElementById('adm-2nd-group').value;
+        const g3 = document.getElementById('adm-3rd-group').value;
+        const deltas = { green: 0, blue: 0, red: 0, yellow: 0 };
+        deltas[g1] += 15;
+        deltas[g2] += 10;
+        deltas[g3] += 5;
+
+        const rows = Object.values(state.groups).map(function (g) {
+          const add = deltas[g.key];
+          return { g: g, add: add, total: g.pts + add };
+        }).sort(function (a, b) { return b.total - a.total; });
+
+        document.getElementById('adm-preview-body').innerHTML = rows.map(function (r) {
+          const deltaText = r.add > 0 ? r.total + ' (+' + r.add + ')' : String(r.total);
+          const cls = r.add >= 15 ? 'text-primary' : (r.add > 0 ? 'text-secondary' : 'text-on-surface-variant');
+          return '<tr>' +
+            '<td class="px-4 py-3"><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full ' + r.g.dot + ' shrink-0" aria-hidden="true"></span><span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">' + r.g.name + '</span></div></td>' +
+            '<td class="px-4 py-3 text-right"><span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">' + r.g.pts + '</span></td>' +
+            '<td class="px-4 py-3 text-right"><span class="font-mono text-mono-md ' + cls + ' tabular-nums" data-design-text-token="mono-md">' + deltaText + '</span></td>' +
+          '</tr>';
+        }).join('');
+      }
+
+      function switchPage(target) {
+        if (target === 'admin' && !adminAuthenticated) {
+          openAdminLogin();
+          return;
+        }
+        state.page = target;
+        document.querySelectorAll('[data-page]').forEach(function (sec) {
+          if (sec.getAttribute('data-page') === target) {
+            sec.removeAttribute('hidden');
+          } else {
+            sec.setAttribute('hidden', '');
+          }
+        });
+        document.querySelectorAll('.nav-link').forEach(function (link) {
+          const active = link.getAttribute('data-nav') === target;
+          link.setAttribute('aria-current', active ? 'page' : 'false');
+          link.classList.toggle('bg-surface-container', active);
+          link.classList.toggle('text-primary', active);
+          link.classList.toggle('text-on-surface-variant', !active);
+        });
+        document.querySelectorAll('.mob-nav-link').forEach(function (link) {
+          const active = link.getAttribute('data-nav') === target;
+          link.setAttribute('aria-current', active ? 'page' : 'false');
+          link.classList.toggle('text-primary', active);
+          link.classList.toggle('text-on-surface-variant', !active);
+        });
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      document.querySelectorAll('[data-nav]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          switchPage(el.getAttribute('data-nav'));
+        });
+      });
+
+      document.getElementById('admin-login-form').addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const email = document.getElementById('admin-username').value.trim();
+        const password = document.getElementById('admin-password').value;
+        const errorEl = document.getElementById('admin-login-error');
+        errorEl.textContent = 'Signing in…';
+        errorEl.removeAttribute('hidden');
+        const { error } = await supabaseClient.auth.signInWithPassword({ email: email, password: password });
+        if (error) {
+          errorEl.textContent = 'Sign-in failed. Check the admin email and password.';
+          document.getElementById('admin-password').select();
+        } else {
+          adminAuthenticated = true;
+          closeAdminLogin();
+          switchPage('admin');
+        }
+      });
+
+      document.getElementById('admin-login-close').addEventListener('click', closeAdminLogin);
+      document.getElementById('admin-login-overlay').addEventListener('click', function (e) {
+        if (e.target.id === 'admin-login-overlay') closeAdminLogin();
+      });
+      document.getElementById('admin-logout').addEventListener('click', async function () {
+        await supabaseClient.auth.signOut();
+        adminAuthenticated = false;
+        switchPage('home');
+      });
+
+      document.getElementById('admin-schedule-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const id = document.getElementById('schedule-id').value;
+        const item = {
+          id: id || ('fixture-' + Date.now()),
+          phase: document.getElementById('schedule-phase').value,
+          sport: document.getElementById('schedule-sport').value,
+          round: document.getElementById('schedule-round').value,
+          teamA: document.getElementById('schedule-team-a').value,
+          teamB: document.getElementById('schedule-team-b').value,
+          teamANumber: document.getElementById('schedule-team-a-number').value,
+          teamBNumber: document.getElementById('schedule-team-b-number').value,
+          status: (state.schedule.find(function (m) { return m.id === id; }) || {}).status || 'UPCOMING',
+          matchId: (state.schedule.find(function (m) { return m.id === id; }) || {}).matchId || null,
+          event: document.getElementById('schedule-event').value.trim(),
+          date: document.getElementById('schedule-date').value,
+          time: document.getElementById('schedule-time').value,
+          venue: document.getElementById('schedule-venue').value.trim(),
+          teams: document.getElementById('schedule-teams').value.trim() || (state.groups[document.getElementById('schedule-team-a').value].name + ' vs ' + state.groups[document.getElementById('schedule-team-b').value].name),
+          notes: document.getElementById('schedule-notes').value.trim()
+        };
+        const existing = state.schedule.findIndex(function (m) { return m.id === id; });
+        if (existing >= 0) state.schedule[existing] = item;
+        else state.schedule.push(item);
+        this.reset();
+        document.getElementById('schedule-id').value = '';
+        document.getElementById('schedule-save-btn').textContent = 'Add Match to Schedule';
+        document.getElementById('schedule-cancel-edit').setAttribute('hidden', '');
+        saveAdminData();
+        renderSchedule();
+      });
+
+      document.getElementById('admin-schedule-list').addEventListener('click', function (e) {
+        const editBtn = e.target.closest('[data-schedule-edit]');
+        const deleteBtn = e.target.closest('[data-schedule-delete]');
+        const startBtn = e.target.closest('[data-schedule-start]');
+        if (startBtn) {
+          const fixture = state.schedule.find(function (item) { return item.id === startBtn.getAttribute('data-schedule-start'); });
+          if (!fixture || fixture.status !== 'UPCOMING') return;
+          const match = {
+            id: 'match-' + Date.now(), fixtureId: fixture.id, sport: fixture.sport,
+            title: (fixture.sport ? fixture.sport + ' · ' : '') + (fixture.event || fixture.round),
+            phase: fixture.phase, round: fixture.round, status: 'LIVE',
+            teamA: fixture.teamA, teamANumber: fixture.teamANumber, scoreA: '0',
+            teamB: fixture.teamB, teamBNumber: fixture.teamBNumber, scoreB: '0',
+            note: fixture.venue || ''
+          };
+          state.matches.unshift(match);
+          fixture.status = 'LIVE';
+          fixture.matchId = match.id;
+          saveAdminData();
+          renderAll();
+          document.getElementById('admin-match-edit-form').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          document.getElementById('match-edit-id').value = match.id;
+          document.getElementById('match-edit-sport').value = match.sport;
+          document.getElementById('match-edit-phase').value = match.phase;
+          document.getElementById('match-edit-round').value = match.round;
+          document.getElementById('match-edit-status').value = 'LIVE';
+          document.getElementById('match-edit-title').value = match.title;
+          document.getElementById('match-edit-team-a').value = match.teamA;
+          document.getElementById('match-edit-team-b').value = match.teamB;
+          document.getElementById('match-edit-score-a').value = match.scoreA;
+          document.getElementById('match-edit-score-b').value = match.scoreB;
+          document.getElementById('match-edit-note').value = match.note;
+          return;
+        }
+        if (editBtn) {
+          const m = state.schedule.find(function (item) { return item.id === editBtn.getAttribute('data-schedule-edit'); });
+          if (!m) return;
+          document.getElementById('schedule-id').value = m.id;
+          document.getElementById('schedule-phase').value = m.phase || 'Intra-house';
+          document.getElementById('schedule-sport').value = m.sport || 'Cricket';
+          document.getElementById('schedule-round').value = m.round || 'League';
+          document.getElementById('schedule-team-a').value = m.teamA || 'green';
+          document.getElementById('schedule-team-b').value = m.teamB || 'blue';
+          document.getElementById('schedule-team-a-number').value = m.teamANumber || '';
+          document.getElementById('schedule-team-b-number').value = m.teamBNumber || '';
+          document.getElementById('schedule-event').value = m.event;
+          document.getElementById('schedule-date').value = m.date;
+          document.getElementById('schedule-time').value = m.time;
+          document.getElementById('schedule-venue').value = m.venue;
+          document.getElementById('schedule-teams').value = m.teams;
+          document.getElementById('schedule-notes').value = m.notes;
+          document.getElementById('schedule-save-btn').textContent = 'Save Schedule Changes';
+          document.getElementById('schedule-cancel-edit').removeAttribute('hidden');
+          document.getElementById('admin-schedule-form').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+        if (deleteBtn && window.confirm('Delete this scheduled match? Any linked live match will also be removed.')) {
+          const fixtureId = deleteBtn.getAttribute('data-schedule-delete');
+          const fixture = state.schedule.find(function (item) { return item.id === fixtureId; });
+          if (fixture && fixture.matchId) state.matches = state.matches.filter(function (item) { return item.id !== fixture.matchId; });
+          state.schedule = state.schedule.filter(function (item) { return item.id !== fixtureId; });
+          saveAdminData();
+          renderAll();
+        }
+      });
+
+      document.getElementById('schedule-cancel-edit').addEventListener('click', function () {
+        document.getElementById('admin-schedule-form').reset();
+        document.getElementById('schedule-id').value = '';
+        document.getElementById('schedule-save-btn').textContent = 'Add Match to Schedule';
+        this.setAttribute('hidden', '');
+      });
+
+      document.getElementById('final-leaderboard-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.querySelectorAll('[data-lb]').forEach(function (input) {
+          const group = state.groups[input.getAttribute('data-lb')];
+          const field = input.getAttribute('data-field');
+          group[field] = Math.max(0, Number(input.value) || 0);
+        });
+        saveAdminData();
+        document.getElementById('admin-banner').removeAttribute('hidden');
+        renderAll();
+      });
+
+      document.getElementById('admin-match-list').addEventListener('click', function (e) {
+        const btn = e.target.closest('[data-match-edit]');
+        if (!btn) return;
+        const m = state.matches.find(function (item) { return item.id === btn.getAttribute('data-match-edit'); });
+        if (!m) return;
+        document.getElementById('match-edit-id').value = m.id;
+        document.getElementById('match-edit-sport').value = m.sport;
+        document.getElementById('match-edit-phase').value = m.phase || 'Inter-house';
+        document.getElementById('match-edit-round').value = m.round || 'Final';
+        document.getElementById('match-edit-status').value = m.status;
+        document.getElementById('match-edit-title').value = m.title;
+        document.getElementById('match-edit-team-a').value = m.teamA;
+        document.getElementById('match-edit-team-b').value = m.teamB;
+        document.getElementById('match-edit-score-a').value = m.scoreA;
+        document.getElementById('match-edit-score-b').value = m.scoreB;
+        document.getElementById('match-edit-note').value = m.note || '';
+        document.getElementById('admin-match-edit-form').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+
+      document.getElementById('admin-match-list').addEventListener('click', function (e) {
+        const finishBtn = e.target.closest('[data-match-finish]');
+        const deleteBtn = e.target.closest('[data-match-delete]');
+        if (finishBtn) {
+          const id = finishBtn.getAttribute('data-match-finish');
+          const match = state.matches.find(function (item) { return item.id === id; });
+          if (!match) return;
+          match.status = 'FINAL';
+          const fixture = state.schedule.find(function (item) { return item.matchId === id; });
+          if (fixture) fixture.status = 'FINISHED';
+          saveAdminData();
+          renderAll();
+          return;
+        }
+        if (deleteBtn && window.confirm('Delete this match and remove it from the public schedule/history?')) {
+          const id = deleteBtn.getAttribute('data-match-delete');
+          const match = state.matches.find(function (item) { return item.id === id; });
+          if (match && match.fixtureId) {
+            const fixture = state.schedule.find(function (item) { return item.id === match.fixtureId; });
+            if (fixture) { fixture.status = 'UPCOMING'; fixture.matchId = null; }
+          }
+          state.matches = state.matches.filter(function (item) { return item.id !== id; });
+          saveAdminData();
+          renderAll();
+        }
+      });
+
+      document.getElementById('admin-match-edit-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const id = document.getElementById('match-edit-id').value;
+        const m = state.matches.find(function (item) { return item.id === id; });
+        if (!m) return;
+        m.sport = document.getElementById('match-edit-sport').value;
+        m.phase = document.getElementById('match-edit-phase').value;
+        m.round = document.getElementById('match-edit-round').value;
+        m.status = document.getElementById('match-edit-status').value;
+        m.title = document.getElementById('match-edit-title').value.trim();
+        m.teamA = document.getElementById('match-edit-team-a').value;
+        m.teamB = document.getElementById('match-edit-team-b').value;
+        m.scoreA = document.getElementById('match-edit-score-a').value.trim();
+        m.scoreB = document.getElementById('match-edit-score-b').value.trim();
+        m.note = document.getElementById('match-edit-note').value.trim();
+        const linkedFixture = state.schedule.find(function (item) { return item.matchId === m.id; });
+        if (linkedFixture) linkedFixture.status = m.status === 'FINAL' ? 'FINISHED' : 'LIVE';
+        saveAdminData();
+        renderAll();
+        document.getElementById('admin-match-edit-form').reset();
+        document.getElementById('match-edit-id').value = '';
+      });
+
+      document.getElementById('match-edit-cancel').addEventListener('click', function () {
+        document.getElementById('admin-match-edit-form').reset();
+        document.getElementById('match-edit-id').value = '';
+      });
+
+
+      document.getElementById('home-match-status-tabs').addEventListener('click', function (e) {
+        const btn = e.target.closest('[data-home-match-filter]');
+        if (!btn) return;
+        state.homeMatchFilter = btn.getAttribute('data-home-match-filter');
+        renderAll();
+      });
+
+      document.getElementById('history-search').addEventListener('input', renderHistory);
+      document.querySelectorAll('.adm-group-select').forEach(function (sel) {
+        sel.addEventListener('change', renderAdminPreview);
+      });
+
+      document.getElementById('admin-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const sport = document.getElementById('adm-sport').value;
+        const eventTitle = document.getElementById('adm-event').value || (sport + ' · Final');
+        const g1 = document.getElementById('adm-1st-group').value;
+        const g2 = document.getElementById('adm-2nd-group').value;
+        const g3 = document.getElementById('adm-3rd-group').value;
+        const n1 = document.getElementById('adm-1st-name').value || state.groups[g1].name;
+        const n2 = document.getElementById('adm-2nd-name').value || state.groups[g2].name;
+        const n3 = document.getElementById('adm-3rd-name').value || state.groups[g3].name;
+        const summary = document.getElementById('adm-summary').value || 'Official result published';
+
+        // A final contributes only to the selected sport's scoreboard.
+        // It does not change the overall house leaderboard points or medal totals.
+        if (/final/i.test(eventTitle)) {
+          state.groups[g1].bySport[sport] = (state.groups[g1].bySport[sport] || 0) + 15;
+          state.groups[g2].bySport[sport] = (state.groups[g2].bySport[sport] || 0) + 10;
+          state.groups[g3].bySport[sport] = (state.groups[g3].bySport[sport] || 0) + 5;
+        }
+
+        state.matches.unshift({
+          id: 'match-' + Date.now(),
+          sport: sport,
+          title: eventTitle,
+          phase: 'Inter-house',
+          round: /semi/i.test(eventTitle) ? 'Semi-final' : 'Final',
+          status: 'FINAL',
+          teamA: g1,
+          scoreA: '1st',
+          teamB: g2,
+          scoreB: '2nd',
+          note: summary
+        });
+
+        const champIdx = state.champions.findIndex(function (c) { return c.sport === sport; });
+        if (champIdx !== -1) {
+          state.champions[champIdx].first = { name: n1, group: g1 };
+          state.champions[champIdx].second = { name: n2, group: g2 };
+          state.champions[champIdx].third = { name: n3, group: g3 };
+        }
+
+        saveAdminData();
+        document.getElementById('admin-banner').removeAttribute('hidden');
+        renderAll();
+      });
+
+      initializeWebsite();
+    })();
+  </script>
+
+
+</body></html>
